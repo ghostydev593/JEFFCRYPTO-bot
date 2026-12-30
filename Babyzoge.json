@@ -1,0 +1,14 @@
+{
+  "name": "Baby Zoge",
+  "symbol": "BABYZOGE",
+  "description": "Baby Zoge is born",
+  "image": "https://raw.githubusercontent.com/ghostydev593/JEFFCRYPTO-bot/refs/heads/main/IMG_20261230_003357.jpg",
+  "external_url": "https://babyzoge.com/",
+  "twitter": "https://x.com/BabyZogex",
+  "creators": [
+    {
+      "address": "DNfuF1L62WWyW3pNakVkyGGFzVVhj4Yr52jSmdTyeBHm",
+      "share": 100
+    }
+  ]
+}
